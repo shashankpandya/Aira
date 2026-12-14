@@ -412,6 +412,3 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file for
 
 For questions or feedback, reach out at [pandyashashank1@gmail.com]
 
----
-
-**Made with ❤️ for students across India**
